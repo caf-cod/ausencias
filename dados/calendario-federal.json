@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T12:21:57.304324+00:00",
+  "checkedAt": "2026-12-02T12:16:56.343608+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "6a4a295bf3312f24f802967d533ff845c73021f14480f40880d4236af5435da2",
+      "hash": "ded9c69b313cfc1c786d27d0dc1ca9db84aa48ca7cf48eca4b7d3a723cbd90a4",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -308,7 +308,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
       "title": "Portaria do MGI orienta sobre o recesso de fim de ano de 2026 no serviço público federal",
       "year": 2026,
-      "hash": "bcf15b315f51cbc35efb2b5ab27ae167dc173b8e333c33a0d1cdae1379946d26",
+      "hash": "ea3834c56c4549741c90b15ff5e6fcef364f3b7c576d4631d089854557cf6bac",
       "published": "2026-08-07",
       "type": "recess",
       "periods": [
@@ -328,37 +328,12 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
       "title": "Ponto facultativo do Dia do Servidor Público será transferido para 30 de outubro",
       "year": 2026,
-      "hash": "ababb021b61eab9121028b8158c00e18ff9db972443b55c5b0e7ea785eb135db",
+      "hash": "8dc759299a9f2b9a108baaff39affb24f6e0f058dfa6abd54d7b09e220bb2fdf",
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
     }
   },
-  "review": [
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=0",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=30",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=60",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
-    }
-  ],
+  "review": [],
   "discovery": "Notícias recentes do MGI (até 3 páginas), Agência Gov e fontes já conhecidas. Não abrange todo o DOU."
 }
