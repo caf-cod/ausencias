@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T11:47:55.787338+00:00",
+  "checkedAt": "2026-12-10T11:52:58.379548+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "61d25480f69d7283a799c26623371ba3a5408e37ca84c1cc75873e1838d7e809",
+      "hash": "b70d730325d3be1f8be6e5469be00f6ab8f572ff0725c0d9ee837f516786092b",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -308,7 +308,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
       "title": "Portaria do MGI orienta sobre o recesso de fim de ano de 2026 no serviço público federal",
       "year": 2026,
-      "hash": "a75f5814262f77316a8ec49dc93e1f3d22c299d3e7169f5166a0be5120e3e2ed",
+      "hash": "22b3afbcaf0e2ece879adf71512ab153f5778e1a8183a2202d8c94729c77ab8e",
       "published": "2026-08-07",
       "type": "recess",
       "periods": [
@@ -328,7 +328,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
       "title": "Ponto facultativo do Dia do Servidor Público será transferido para 30 de outubro",
       "year": 2026,
-      "hash": "56970ddad723c1e89751106484e359e48faf0095aa03454a80121df5df22a8f5",
+      "hash": "a126865dcacd89260fc001c65c406f393b736ccc22aba67cc345489fabdfa66a",
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
