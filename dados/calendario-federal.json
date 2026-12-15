@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T01:52:37.892687+00:00",
+  "checkedAt": "2026-12-15T07:37:42.987950+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "d0538f3162993ac933c8cddd33a209b2710626f218fe81ccc7fe61bc5aa55c6d",
+      "hash": "72bdc5426daad081d63539cd9f904c102f95e141000b5c9ac7c1487d3251b2a6",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -328,7 +328,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
       "title": "Ponto facultativo do Dia do Servidor Público será transferido para 30 de outubro",
       "year": 2026,
-      "hash": "eddd8beebe3e410a3db92de5a580e1dd82517606fbedc3f0914fe007c527a3fa",
+      "hash": "81b688d35562c5c54c7fe9e88e659433252806590c876811a214131f8824cad6",
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
