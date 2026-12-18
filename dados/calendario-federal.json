@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T16:30:30.807305+00:00",
+  "checkedAt": "2026-12-18T16:13:31.639031+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "d6af027bfd25def40832e43a5dd732f47518995bcde56507752e80809d6548e2",
+      "hash": "06a9b447da497085333966fa1f4cc4dadb0b818d991bdcbff2d282384de3237d",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -334,11 +334,6 @@
       "date": "2026-10-30"
     }
   },
-  "review": [
-    {
-      "source": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-segue-mobilizado-durante-o-fim-do-ano-no-combate-aos-incendios-no-oeste-do-para-e-no-amazonas",
-      "reason": "Título não identifica calendário ou recesso"
-    }
-  ],
+  "review": [],
   "discovery": "Notícias recentes do MGI (até 3 páginas), Agência Gov e fontes já conhecidas. Não abrange todo o DOU."
 }
