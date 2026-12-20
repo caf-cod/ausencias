@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T15:27:32.739877+00:00",
+  "checkedAt": "2026-12-20T15:40:40.225278+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "1f5afee65c206b5347b33455d04fae858ffac2e774504b5f5f6d2467d36e3a0d",
+      "hash": "b193c2715def66751749d426e2607300574e676a9d813f5a157ca7e57eead07a",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -308,7 +308,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
       "title": "Portaria do MGI orienta sobre o recesso de fim de ano de 2026 no serviço público federal",
       "year": 2026,
-      "hash": "0ecca84c0e741fb8eb96fbaaf180b9eb71600b78d2509984bdbd087fa5daa20e",
+      "hash": "2fba4708fcbd8510a14c8227218bbb7a3d025c3c039d292d86f3dbb21d6b8e64",
       "published": "2026-08-07",
       "type": "recess",
       "periods": [
