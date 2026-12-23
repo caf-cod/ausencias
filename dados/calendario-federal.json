@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T17:31:55.992469+00:00",
+  "checkedAt": "2026-12-23T17:16:03.832498+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -165,7 +165,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "322f27ada433e2e6f42139edddabafecef422f130f6871454ee844a3d002b35f",
+      "hash": "5420ad7ade97d95bd5c41c819b94fdbe8c2fceb6759eebe69b7d11706fa528a1",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -334,6 +334,31 @@
       "date": "2026-10-30"
     }
   },
-  "review": [],
+  "review": [
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=0",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=30",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias?b_start:int=60",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    }
+  ],
   "discovery": "Notícias recentes do MGI (até 3 páginas), Agência Gov e fontes já conhecidas. Não abrange todo o DOU."
 }
