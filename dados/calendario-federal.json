@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T17:56:39.553465+00:00",
+  "checkedAt": "2026-12-30T21:19:40.510039+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -140,6 +140,152 @@
       ],
       "source": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "published": "2025-12-30"
+    },
+    "2027": {
+      "entries": [
+        {
+          "date": "2027-01-01",
+          "name": ": Confraternização Universal",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-01-04",
+          "name": ": preparação para a posse presidencial",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-01-05",
+          "name": ": posse presidencial",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-08",
+          "name": ": Carnaval",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-09",
+          "name": ": Carnaval",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-10",
+          "name": ": Quarta-feira de Cinzas — até as 14h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-03-26",
+          "name": ": Paixão de Cristo",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-04-21",
+          "name": ": Tiradentes",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-01",
+          "name": ": Dia Mundial do Trabalho",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-27",
+          "name": ": Corpus Christi",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-28",
+          "name": ": ponto facultativo",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-09-07",
+          "name": ": Independência do Brasil",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-10-12",
+          "name": ": Nossa Senhora Aparecida",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-10-28",
+          "name": ": Dia do Servidor Público Federal (ponto facultativo), a ser comemorado em 1º de novembro",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-02",
+          "name": ": Finados",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-15",
+          "name": ": Proclamação da República",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-20",
+          "name": ": Dia Nacional de Zumbi e da Consciência Negra",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-24",
+          "name": ": véspera de Natal — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-25",
+          "name": ": Natal",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-31",
+          "name": ": véspera de Ano Novo — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        }
+      ],
+      "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027",
+      "published": "2026-12-30"
     }
   },
   "recess": {
@@ -165,7 +311,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "e8c9a393e8a42cc5258948d03dd1811211e45aef305cc4213d846d0169b64dc7",
+      "hash": "425bbbd812d4da48409b14434c6c631bb97bf425e903df4da2df0f9e1912b47c",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -308,7 +454,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
       "title": "Portaria do MGI orienta sobre o recesso de fim de ano de 2026 no serviço público federal",
       "year": 2026,
-      "hash": "4ac8fd2cfffc098853da264aba4f2011c0fe0f5cc5ab5d5d0bc832b349969ad3",
+      "hash": "451469403dd70acd5c9ae524231a78e8d014f0373dc7ba5d83b0f9b6c2308493",
       "published": "2026-08-07",
       "type": "recess",
       "periods": [
@@ -332,6 +478,278 @@
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
+    },
+    "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027": {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027",
+      "title": "Divulgados os feriados e pontos facultativos para servidores federais em 2027",
+      "year": 2027,
+      "hash": "ce6f5372e147c48a4acc57786bdb7e4ae5771ef62ea72b8f75f656312b784980",
+      "published": "2026-12-30",
+      "type": "calendar",
+      "entries": [
+        {
+          "date": "2027-01-01",
+          "name": ": Confraternização Universal",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-01-04",
+          "name": ": preparação para a posse presidencial",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-01-05",
+          "name": ": posse presidencial",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-08",
+          "name": ": Carnaval",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-09",
+          "name": ": Carnaval",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-02-10",
+          "name": ": Quarta-feira de Cinzas — até as 14h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-03-26",
+          "name": ": Paixão de Cristo",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-04-21",
+          "name": ": Tiradentes",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-01",
+          "name": ": Dia Mundial do Trabalho",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-27",
+          "name": ": Corpus Christi",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-05-28",
+          "name": ": ponto facultativo",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-09-07",
+          "name": ": Independência do Brasil",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-10-12",
+          "name": ": Nossa Senhora Aparecida",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-10-28",
+          "name": ": Dia do Servidor Público Federal (ponto facultativo), a ser comemorado em 1º de novembro",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-02",
+          "name": ": Finados",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-15",
+          "name": ": Proclamação da República",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-11-20",
+          "name": ": Dia Nacional de Zumbi e da Consciência Negra",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-24",
+          "name": ": véspera de Natal — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-25",
+          "name": ": Natal",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        },
+        {
+          "date": "2027-12-31",
+          "name": ": véspera de Ano Novo — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027"
+        }
+      ]
+    },
+    "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027": {
+      "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027",
+      "title": "Confira o calendário oficial de feriados nacionais e pontos facultativos em 2027",
+      "year": 2027,
+      "hash": "c6876c57c106ce32ece7ff0ffdfa29a5788756547a02c70f780f12c55a493f00",
+      "published": "2026-12-29",
+      "type": "calendar",
+      "entries": [
+        {
+          "date": "2027-01-01",
+          "name": "Confraternização Universal ( feriado nacional )",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "preparação para Posse Presidencial , nas unidades administrativas dos órgãos e das entidades da Administração Pública federal localizadas na Esplanada dos Ministérios , em Brasília, Distrito Federal",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "Carnaval",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-02-10",
+          "name": "Quarta- feira de Cinzas — até as 14h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Paixão de Cristo",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-04-21",
+          "name": "Tiradentes",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Dia Mundial do Trabalho",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "Ponto facultativo federal",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-10-12",
+          "name": "Nossa Senhora Aparecida",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-10-28",
+          "name": "Dia do Servidor Público federal ( ponto facultativo ), a ser comemorado no dia 01 de novembro",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-11-02",
+          "name": "Finados",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-11-15",
+          "name": "Proclamação da República",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-11-20",
+          "name": "Dia Nacional de Zumbi e da Consciência Negra",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Véspera do Natal — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Natal ( feriado nacional ); e",
+          "kind": "Feriado nacional",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        },
+        {
+          "date": "2027-12-31",
+          "name": "Véspera do Ano Novo — após as 13h",
+          "kind": "Ponto facultativo federal",
+          "automatic": true,
+          "source": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        }
+      ]
     }
   },
   "review": [],
