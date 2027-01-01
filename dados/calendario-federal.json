@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T17:52:08.383593+00:00",
+  "checkedAt": "2027-01-01T18:10:31.133153+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -311,7 +311,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "f483eb84c644d4ec4b762d87df37d0c398729f422e91da3b01976cbe27f09113",
+      "hash": "320bc419e57d5815db601b2667ea24a01efb73e04f97caa31f0b36b964aaa1bd",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -474,7 +474,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
       "title": "Ponto facultativo do Dia do Servidor Público será transferido para 30 de outubro",
       "year": 2026,
-      "hash": "6056d7447430d39301d11c0f44591d4198b762623bad37b16ba416bee8da9821",
+      "hash": "8d6c6c1bc758bb112d39c78be4378297704eb65ffa92399a61321cd822454241",
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
@@ -483,7 +483,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027",
       "title": "Divulgados os feriados e pontos facultativos para servidores federais em 2027",
       "year": 2027,
-      "hash": "d26f8dfdd951e87abf300d5a480563b81ee9415ec2d3453558466587a8cf0f22",
+      "hash": "cc254c0a912a62d16435a82fe69e56750125691f91ef6dd45125a821c39dcf9b",
       "published": "2026-12-30",
       "type": "calendar",
       "entries": [
@@ -633,7 +633,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027",
       "title": "Confira o calendário oficial de feriados nacionais e pontos facultativos em 2027",
       "year": 2027,
-      "hash": "8f97d86ebad765ba83a04689ac1edd00c020ef81ae69b492b8011a8afa2b3cb9",
+      "hash": "c6876c57c106ce32ece7ff0ffdfa29a5788756547a02c70f780f12c55a493f00",
       "published": "2026-12-29",
       "type": "calendar",
       "entries": [
