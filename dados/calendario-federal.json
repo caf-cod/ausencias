@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T18:10:31.133153+00:00",
+  "checkedAt": "2027-01-02T16:54:13.468662+00:00",
   "years": {
     "2026": {
       "entries": [
@@ -311,7 +311,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202512/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
       "title": "Governo divulga calendário de feriados e pontos facultativos de 2026. Confira",
       "year": 2026,
-      "hash": "320bc419e57d5815db601b2667ea24a01efb73e04f97caa31f0b36b964aaa1bd",
+      "hash": "ddcb49b9346db6535b5fde91c680ad7841a6d2dc2383d60adb428aa0b02ef362",
       "published": "2025-12-30",
       "type": "calendar",
       "entries": [
@@ -454,7 +454,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/portaria-do-mgi-orienta-sobre-o-recesso-de-fim-de-ano-de-2026-no-servico-publico-federal",
       "title": "Portaria do MGI orienta sobre o recesso de fim de ano de 2026 no serviço público federal",
       "year": 2026,
-      "hash": "4ac8fd2cfffc098853da264aba4f2011c0fe0f5cc5ab5d5d0bc832b349969ad3",
+      "hash": "451469403dd70acd5c9ae524231a78e8d014f0373dc7ba5d83b0f9b6c2308493",
       "published": "2026-08-07",
       "type": "recess",
       "periods": [
@@ -474,7 +474,7 @@
       "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/outubro/ponto-facultativo-do-dia-do-servidor-publico-sera-transferido-para-30-de-outubro",
       "title": "Ponto facultativo do Dia do Servidor Público será transferido para 30 de outubro",
       "year": 2026,
-      "hash": "8d6c6c1bc758bb112d39c78be4378297704eb65ffa92399a61321cd822454241",
+      "hash": "6056d7447430d39301d11c0f44591d4198b762623bad37b16ba416bee8da9821",
       "published": "2026-10-26",
       "type": "transfer",
       "date": "2026-10-30"
@@ -483,7 +483,7 @@
       "url": "https://agenciagov.ebc.com.br/noticias/202612/mgi-estabelece-calendario-de-feriados-e-pontos-facultativos-de-2027",
       "title": "Divulgados os feriados e pontos facultativos para servidores federais em 2027",
       "year": 2027,
-      "hash": "cc254c0a912a62d16435a82fe69e56750125691f91ef6dd45125a821c39dcf9b",
+      "hash": "3cd590f262a2a9758f7f9642724433db3791119af4bf1c6a78a802df24f7f36b",
       "published": "2026-12-30",
       "type": "calendar",
       "entries": [
